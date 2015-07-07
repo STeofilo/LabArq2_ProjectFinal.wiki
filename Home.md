@@ -4,7 +4,7 @@ Graficamente o Mandelbrot, pode ser dividido em um conjunto infinito de figura s
 [<https://pt.wikipedia.org/wiki/Conjunto_de_Mandelbrot>](Wikipedia: Conjunto de Mandelbrot)
 
 ## Projeto Final
-Neste trabalho buscando fundamentar os assuntos trados em nas aulas da matéria Laboratório de Arquitetura de Computadores 2 me propus a acelerar o algoritmos do Mandelbrot (mandelbrot.c) por meio de instruções SIMD usando inline assembly.
+Este trabalho busca fundamentar os assuntos trados em nas aulas da matéria Laboratório de Arquitetura de Computadores 2. Foi proporto a acelerar o algoritmos do Mandelbrot (mandelbrot.c) por meio de instruções SIMD usando inline assembly.
 
 ### Visão Geral
 Utilizei instruções SIMD SSE para este projeto levando em consideração a arquitetura da máquina que utilizei para os testes.
