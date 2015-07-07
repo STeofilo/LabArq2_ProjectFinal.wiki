@@ -15,6 +15,7 @@ Assim, realizei algumas mudanças no código dado, trocando as variáveis do tip
 Observando o algoritmo original julguei sendo de maior relevância o laço a seguir:
 
 ![](https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1639&authkey=!APIvpRtjpGX_6hc&v=3&ithint=photo%2cpng)
+
 <https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1639&authkey=!APIvpRtjpGX_6hc&v=3&ithint=photo%2cpng>
 
 Assim, realizei algumas mudanças no código dado, trocando as variáveis, mostradas no código anterior, do tipo double para float e tornando-as um vetor de 4 posições (variável global TAM) para poder fazer um número maior de cálculos ao mesmo tempo.
@@ -22,14 +23,20 @@ Com isso precisei alterar todas as outras partes do código que continha essas v
 A maior dificuldade encontrada foi com relação ao critério de parada do laço. Optei por rodar o laço o número máximo de vezes e a segunda comparação ser feita juntamente com os cálculos e adicionar uma flag para para o laço caso todos as quatro possibilidades também fossem satisfeitas pela segunda condição, já que ela dependia do cálculo feito dentro do laço. O código ficou da seguinte forma:
 
 ![](https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1640&authkey=!AFcv4FxqPItYrJc&v=3&ithint=photo%2cpng)
+
 <https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1640&authkey=!AFcv4FxqPItYrJc&v=3&ithint=photo%2cpng>
 Para que todas essas alterações fossem feitas foi preciso alterar outras partes do código.
 
 ### Resultados
 Para compara o desempenho foi coletado, a partir dos programas, o tempo gasto em 5 execuções de cada um deles e cheguei ao seguinte gráfico dado pela média:
+
 ![](https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1641&authkey=!AJMcL1UMr1MVeRM&v=3&ithint=photo%2cpng)
 
-<https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1641&authkey=!AJMcL1UMr1MVeRM&v=3&ithint=photo%2cpng>
+![](https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1643&authkey=!AN_ax8tFCkTiAzw&v=3&ithint=photo%2cpng)
+
+<https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1644&authkey=!AMh9MigCqQJ0Y38&v=3&ithint=photo%2cpng>
+
+<https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1643&authkey=!AN_ax8tFCkTiAzw&v=3&ithint=photo%2cpng>
 
 ### Concluão
 O desempenho do programa paralelizado com instruções SIMD SSE é aproximadamente 40% mais rápido nos testes feitos.
@@ -39,4 +46,5 @@ Esses dados se tornam possíveis graças a diminuição de um quarto na quantida
 ### Imagens geradas
 
 ![](https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1642&authkey=!AGOm04GJzKa2vO0&v=3&ithint=photo%2cpng)
+
 <https://onedrive.live.com/redir?resid=FBC5C325BD0F894B!1642&authkey=!AGOm04GJzKa2vO0&v=3&ithint=photo%2cpng>
